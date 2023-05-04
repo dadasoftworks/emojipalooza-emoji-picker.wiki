@@ -14,13 +14,13 @@
 - ...
 
 
-# Explanation
-![About explanation — Explanation is understanding-oriented.](https://user-images.githubusercontent.com/91064300/236347376-deb6b405-4ef1-46e7-8ade-8ddd7b6ae52d.png)
+# Tutorials
+![About tutorials — Tutorials are lessons that take the reader by the hand through a series of steps to complete a project of some kind. Tutorials are learning-oriented.](https://user-images.githubusercontent.com/91064300/236346146-703cbc5b-6c45-48f2-bc84-7ef93ee5bacf.png)
 
 - ...
 
 
-# Tutorials
-![About tutorials — Tutorials are lessons that take the reader by the hand through a series of steps to complete a project of some kind. Tutorials are learning-oriented.](https://user-images.githubusercontent.com/91064300/236346146-703cbc5b-6c45-48f2-bc84-7ef93ee5bacf.png)
+# Explanation
+![About explanation — Explanation is understanding-oriented.](https://user-images.githubusercontent.com/91064300/236347376-deb6b405-4ef1-46e7-8ade-8ddd7b6ae52d.png)
 
 - ...
