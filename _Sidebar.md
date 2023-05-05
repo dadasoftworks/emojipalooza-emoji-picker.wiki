@@ -13,12 +13,12 @@
 > ***Lessons** that take you by the hand through a series of steps to complete some project.*
 
 <details>
-    <summary><h2>🚧  D E V</h2></summary>
+    <summary><h4>🚧  D E V</h4></summary>
     This is how you dropdown.
 </details>
 
 <details>
-    <summary><h2>👤  U S R</h2></summary>
+    <summary><h4>👤  U S R</h4></summary>
     This is how you dropdown.
 </details>
 
