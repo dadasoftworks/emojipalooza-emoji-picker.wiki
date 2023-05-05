@@ -12,7 +12,7 @@
 
 > ***Lessons** that take you by the hand through a series of steps to complete some project.*
 
-| [🚧 `D E V`]() || [👤 `U S R`]() |
+| [🚧` D E V `]() || [👤 `U S R`]() |
 |-|-|-|
 
 
