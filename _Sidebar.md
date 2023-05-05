@@ -7,7 +7,7 @@
 
 <br>
 
-# 📑 EMOJIPALOOZA_DOCS
+# 📑 EMOJIPALOOZA DOCS
 
 <br>
 
