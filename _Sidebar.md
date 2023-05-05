@@ -34,7 +34,8 @@
 <br>
 
 # Reference
-![About reference — Reference material is information-oriented.](https://user-images.githubusercontent.com/91064300/236347241-f2034691-cb00-4452-b160-3e193d23963e.png)
+![About reference — Reference material is information-oriented.](https://user-images.githubusercontent.com/91064300/236523230-a4923ae2-2638-4b15-81cb-2924895301a2.jpeg)
+
 
 > *Technical **descriptions** of the Emojipedia "machinery"—and how to operate it.*
 
