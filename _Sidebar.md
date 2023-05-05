@@ -43,7 +43,7 @@
 
 ![About reference](https://user-images.githubusercontent.com/91064300/236527181-88770bbb-6b75-4ab0-a5c4-1d96dbc57450.jpeg)
 
-> *Technical **descriptions** of the Emojipedia machinery—and how to operate it.*
+> *Technical **descriptions** of the machinery and how to operate it.*
 
 | [🚧 ` D E V `]() |
 |-|
