@@ -13,12 +13,12 @@
 > ***Lessons** that take you by the hand through a series of steps to complete some project.*
 
 <details>
-    <summary><h4>🚧  D E V</h4></summary>
+    <summary><h4>🚧  DEV</h4></summary>
     This is how you dropdown.
 </details>
 
 <details>
-    <summary><h4>👤  U S R</h4></summary>
+    <summary><h4>👤  USR</h4></summary>
     This is how you dropdown.
 </details>
 
@@ -44,8 +44,15 @@
 
 > ***Directions** that take you through the steps required to solve a real-world problem.*
 
-| [🚧  `D E V`]() || [👤  `U S R`]() |
-|-|-|-|
+<details>
+    <summary><h4>🚧  DEV</h4></summary>
+    This is how you dropdown.
+</details>
+
+<details>
+    <summary><h4>👤  USR</h4></summary>
+    This is how you dropdown.
+</details>
 
 <br>
 
@@ -53,8 +60,15 @@
 
 > *Technical **descriptions** of the machinery and how to operate it.*
 
-| [🚧  `D E V`]() || [👤  `U S R`]() |
-|-|-|-|
+<details>
+    <summary><h4>🚧  DEV</h4></summary>
+    This is how you dropdown.
+</details>
+
+<details>
+    <summary><h4>👤  USR</h4></summary>
+    This is how you dropdown.
+</details>
 
 
 <br>
