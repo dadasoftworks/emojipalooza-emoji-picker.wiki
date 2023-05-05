@@ -1,13 +1,12 @@
----
+# 📑 DOCS
 
-![sign-construction_in_progress](https://user-images.githubusercontent.com/91064300/236451593-1c1b8e5c-e406-4876-a525-afe5a1dc3538.jpg)
+![7303970a06614810bbb09ad5e067d5fa---narrow](https://user-images.githubusercontent.com/91064300/236556061-3dbd734a-915a-4cf4-b5c9-6ae9a1391fcf.png)
 
----
 
 
 <br>
 
-# 📑 DOCS
+
 
 <br>
 
@@ -54,3 +53,10 @@
 | [🚧`  D E V`]() || [👤`  U S R`]() |
 |-|-|-|
 
+<br>
+
+---
+
+![sign-construction_in_progress](https://user-images.githubusercontent.com/91064300/236451593-1c1b8e5c-e406-4876-a525-afe5a1dc3538.jpg)
+
+---
