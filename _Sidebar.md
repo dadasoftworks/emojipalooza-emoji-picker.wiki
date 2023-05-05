@@ -39,7 +39,7 @@
 
 > ***Directions** that take you through the steps required to solve a real-world problem.*
 
-| [🚧`  D E V`]() || [🚘`  U S R`]() |
+| [🚧`  D E V`]() || [👤`  U S R`]() |
 |-|-|-|
 
 
