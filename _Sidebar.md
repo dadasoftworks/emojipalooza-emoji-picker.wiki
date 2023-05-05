@@ -24,12 +24,6 @@
 
 <br>
 
-| [🚧  `D E V`]() || [👤  `U S R`]() |
-|-|-|-|
-
-
-<br>
-
 # ![About explanation](https://user-images.githubusercontent.com/91064300/236528146-112413a6-1b40-4d70-8412-a02d8dac9c2e.jpeg)
 
 > ***Discussions** that clarify and illuminate particular topics.*
