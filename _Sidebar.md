@@ -16,7 +16,7 @@
 
 > ***Lessons** that take you by the hand through a series of steps to complete some project.*
 
-| [🦺`  D E V`]() || [🗣️`  U S R`]() |
+| [🚧`  D E V`]() || [👤`  U S R`]() |
 |-|-|-|
 
 
@@ -27,7 +27,7 @@
 
 > ***Discussions** that clarify and illuminate particular topics.*
 
-| [🚧`  D E V`]() || [🗣️`  U S R`]() |
+| [🚧`  D E V`]() || [👤`  U S R`]() |
 |-|-|-|
 
 
@@ -51,6 +51,6 @@
 
 > *Technical **descriptions** of the Emojipedia "machinery"—and how to operate it.*
 
-| [🚧`  D E V`]() || [🚘`  U S R`]() |
+| [🚧`  D E V`]() || [👤`  U S R`]() |
 |-|-|-|
 
