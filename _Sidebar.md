@@ -15,8 +15,9 @@
 
 > ***Discussions** that clarify and illuminate particular topics.*
 
-| [🚧`  D E V`]() || [👤`  U S R`]() |
-|-|-|-|
+| [🚧`  D E V`]() |
+|-|
+| [👤`  U S R`]() |
 
 
 ## How-to guides
