@@ -25,7 +25,8 @@
 <br>
 
 # How-to guides
-![About how-to guides — How-to guides are goal-oriented.](https://user-images.githubusercontent.com/91064300/236346933-e63cd96c-f6ca-453b-bda7-4af9dfd3d0bc.png)
+![About how-to guides — How-to guides are goal-oriented.](https://user-images.githubusercontent.com/91064300/236524127-7d8dc143-d615-4efa-b724-5ee88ffb3d5f.jpeg)
+
 
 > ***Directions** that take you through the steps required to solve a real-world problem.*
 
