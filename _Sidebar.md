@@ -12,14 +12,20 @@
 
 > ***Lessons** that take you by the hand through a series of steps to complete some project.*
 
-<details>
-    <summary><h4>🚧  DEV</h4></summary>
-    This is how you dropdown.
+<details closed>
+  <summary><h4>🚧  DEV</h4></summary>
+
+  - [...]()
+  - [...]()
+
 </details>
 
-<details>
-    <summary><h4>👤  USR</h4></summary>
-    This is how you dropdown.
+<details closed>
+  <summary><h4>👤  USR</h4></summary>
+
+  - [...]()
+  - [...]()
+
 </details>
 
 <br>
@@ -28,14 +34,20 @@
 
 > ***Discussions** that clarify and illuminate particular topics.*
 
-<details>
-    <summary><h4>🚧  DEV</h4></summary>
-    This is how you dropdown.
+<details closed>
+  <summary><h4>🚧  DEV</h4></summary>
+
+  - [...]()
+  - [...]()
+
 </details>
 
-<details>
-    <summary><h4>👤  USR</h4></summary>
-    This is how you dropdown.
+<details closed>
+  <summary><h4>👤  USR</h4></summary>
+
+  - [...]()
+  - [...]()
+
 </details>
 
 <br>
@@ -44,14 +56,20 @@
 
 > ***Directions** that take you through the steps required to solve a real-world problem.*
 
-<details>
-    <summary><h4>🚧  DEV</h4></summary>
-    This is how you dropdown.
+<details closed>
+  <summary><h4>🚧  DEV</h4></summary>
+
+  - [...]()
+  - [...]()
+
 </details>
 
-<details>
-    <summary><h4>👤  USR</h4></summary>
-    This is how you dropdown.
+<details closed>
+  <summary><h4>👤  USR</h4></summary>
+
+  - [...]()
+  - [...]()
+
 </details>
 
 <br>
@@ -60,16 +78,21 @@
 
 > *Technical **descriptions** of the machinery and how to operate it.*
 
-<details>
-    <summary><h4>🚧  DEV</h4></summary>
-    This is how you dropdown.
+<details closed>
+  <summary><h4>🚧  DEV</h4></summary>
+
+  - [...]()
+  - [...]()
+
 </details>
 
-<details>
-    <summary><h4>👤  USR</h4></summary>
-    This is how you dropdown.
-</details>
+<details closed>
+  <summary><h4>👤  USR</h4></summary>
 
+  - [...]()
+  - [...]()
+
+</details>
 
 <br>
 <br>
