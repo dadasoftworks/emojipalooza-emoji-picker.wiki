@@ -10,7 +10,7 @@
 # Tutorials
 ![About tutorials — Tutorials are learning-oriented.](https://user-images.githubusercontent.com/91064300/236346146-703cbc5b-6c45-48f2-bc84-7ef93ee5bacf.png)
 
-> ***Lessons** that take you by the hand through a series of steps to complete a project of some kind.*
+> ***Lessons** that take you by the hand through a series of steps to complete some project.*
 - ...
 
 <br>
