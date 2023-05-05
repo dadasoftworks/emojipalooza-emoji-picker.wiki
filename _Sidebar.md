@@ -25,8 +25,7 @@
 <br>
 
 # How-to guides
-![About how-to guides](https://user-images.githubusercontent.com/91064300/236524127-7d8dc143-d615-4efa-b724-5ee88ffb3d5f.jpeg)
-
+![About how-to guides](https://user-images.githubusercontent.com/91064300/236527548-c0b6ca40-a66d-4621-b39e-b4b112d3551f.jpeg)
 
 > ***Directions** that take you through the steps required to solve a real-world problem.*
 
