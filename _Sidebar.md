@@ -1,9 +1,5 @@
 # 📑 DOCS
 
-![7303970a06614810bbb09ad5e067d5fa---narrow](https://user-images.githubusercontent.com/91064300/236556061-3dbd734a-915a-4cf4-b5c9-6ae9a1391fcf.png)
-
-
-
 <br>
 
 
