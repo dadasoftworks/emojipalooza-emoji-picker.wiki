@@ -7,7 +7,7 @@
 
 <br>
 
-# 📑 Emojipalooza docs
+# 📑 EMOJIPALOOZA_DOCS
 
 <br>
 
