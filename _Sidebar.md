@@ -14,20 +14,20 @@
 
 > ***Lessons** that take you by the hand through a series of steps to complete some project.*
 
-| [🚧`  D E V`]() |
+| [🚧 ` D E V `]() |
 |-|
 ||
-| [👤`  U S R`]() |
+| [👤 ` U S R `]() |
 
 ## Explanations
 ![About explanation](https://user-images.githubusercontent.com/91064300/236528146-112413a6-1b40-4d70-8412-a02d8dac9c2e.jpeg)
 
 > ***Discussions** that clarify and illuminate particular topics.*
 
-| [🚧`  D E V`]() |
+| [🚧 ` D E V `]() |
 |-|
 ||
-| [👤`  U S R`]() |
+| [👤 ` U S R `]() |
 
 ## How-to guides
 
@@ -35,10 +35,10 @@
 
 > ***Directions** that take you through the steps required to solve a real-world problem.*
 
-| [🚧`  D E V`]() |
+| [🚧 ` D E V `]() |
 |-|
 ||
-| [👤`  U S R`]() |
+| [👤 ` U S R `]() |
 
 ## Reference
 
@@ -46,10 +46,10 @@
 
 > *Technical **descriptions** of the Emojipedia "machinery"—and how to operate it.*
 
-| [🚧`  D E V`]() |
+| [🚧 ` D E V `]() |
 |-|
 ||
-| [👤`  U S R`]() |
+| [👤 ` U S R `]() |
 
 
 <br>
