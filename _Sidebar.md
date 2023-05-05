@@ -28,8 +28,15 @@
 
 > ***Discussions** that clarify and illuminate particular topics.*
 
-| [🚧  `D E V`]() || [👤  `U S R`]() |
-|-|-|-|
+<details>
+    <summary><h4>🚧  DEV</h4></summary>
+    This is how you dropdown.
+</details>
+
+<details>
+    <summary><h4>👤  USR</h4></summary>
+    This is how you dropdown.
+</details>
 
 <br>
 
