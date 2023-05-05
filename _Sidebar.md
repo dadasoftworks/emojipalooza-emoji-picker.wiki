@@ -9,6 +9,7 @@
 
 # 📑 Emojipalooza docs
 
+<br>
 
 ## Tutorials
 ![About tutorials](https://user-images.githubusercontent.com/91064300/236526228-cbba2de1-706b-4fc5-a431-e3410b38a7a8.jpeg)
