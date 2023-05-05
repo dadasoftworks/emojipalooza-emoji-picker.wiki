@@ -7,7 +7,7 @@
 
 <br>
 
-# 📑 EMOJIPALOOZA DOCS
+# 📑 DOCS
 
 <br>
 
