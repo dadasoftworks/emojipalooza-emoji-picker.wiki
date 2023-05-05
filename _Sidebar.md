@@ -16,7 +16,7 @@
 <br>
 
 # Explanation
-![About explanation](https://user-images.githubusercontent.com/91064300/236525208-ba33ca8d-8a0f-449e-b683-34a459a873c6.jpeg)
+![About explanation](https://user-images.githubusercontent.com/91064300/236527834-02e24cd3-a4e0-461b-a471-fad4d2c932dc.jpeg)
 
 > ***Discussions** that clarify and illuminate particular topics.*
 
