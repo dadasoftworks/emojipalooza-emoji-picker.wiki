@@ -8,7 +8,7 @@
 <br>
 
 # Tutorials
-![About tutorials](https://user-images.githubusercontent.com/91064300/236346146-703cbc5b-6c45-48f2-bc84-7ef93ee5bacf.png)
+![About tutorials](https://user-images.githubusercontent.com/91064300/236526228-cbba2de1-706b-4fc5-a431-e3410b38a7a8.jpeg)
 
 > ***Lessons** that take you by the hand through a series of steps to complete some project.*
 - ...
