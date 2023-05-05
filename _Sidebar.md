@@ -17,8 +17,8 @@
 
 | [🚧`  D E V`]() |
 |-|
+||
 | [👤`  U S R`]() |
-
 
 ## How-to guides
 
@@ -26,9 +26,10 @@
 
 > ***Directions** that take you through the steps required to solve a real-world problem.*
 
-| [🚧`  D E V`]() || [👤`  U S R`]() |
-|-|-|-|
-
+| [🚧`  D E V`]() |
+|-|
+||
+| [👤`  U S R`]() |
 
 ## Reference
 
@@ -36,9 +37,10 @@
 
 > *Technical **descriptions** of the Emojipedia "machinery"—and how to operate it.*
 
-| [🚧`  D E V`]() || [👤`  U S R`]() |
-|-|-|-|
-
+| [🚧`  D E V`]() |
+|-|
+||
+| [👤`  U S R`]() |
 
 
 <br>
