@@ -1,8 +1,5 @@
 # 📑 DOCS
 
-<br>
-
-
 ## Tutorials
 ![About tutorials](https://user-images.githubusercontent.com/91064300/236526228-cbba2de1-706b-4fc5-a431-e3410b38a7a8.jpeg)
 
@@ -12,8 +9,6 @@
 |-|-|-|
 
 
-<br>
-
 ## Explanations
 ![About explanation](https://user-images.githubusercontent.com/91064300/236528146-112413a6-1b40-4d70-8412-a02d8dac9c2e.jpeg)
 
@@ -22,8 +17,6 @@
 | [🚧`  D E V`]() || [👤`  U S R`]() |
 |-|-|-|
 
-
-<br>
 
 ## How-to guides
 
@@ -35,8 +28,6 @@
 |-|-|-|
 
 
-<br>
-
 ## Reference
 
 ![About reference](https://user-images.githubusercontent.com/91064300/236527181-88770bbb-6b75-4ab0-a5c4-1d96dbc57450.jpeg)
@@ -46,8 +37,9 @@
 | [🚧`  D E V`]() || [👤`  U S R`]() |
 |-|-|-|
 
-<br>
 
+
+---
 ---
 
 ![sign-construction_in_progress](https://user-images.githubusercontent.com/91064300/236451593-1c1b8e5c-e406-4876-a525-afe5a1dc3538.jpg)
